@@ -1,0 +1,129 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(221, 217, 213, 0.677);
+    padding: 20px;
+}
+h1{
+    text-transform: capitalize;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgba(39, 23, 11, 0.677);
+    text-align: center;
+}
+.calc{
+    height: auto;
+    width: 500px;
+    max-width: 100%;
+    box-sizing: border-box;
+    border: 2px solid rgba(142, 117, 99, 0.677) ;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    margin: 20px;
+    background-color: rgba(142, 117, 99, 0.677);
+    box-shadow: 0 0 10px 9px rgba(48, 23, 6, 0.677);
+}
+button{
+    height: 50px;
+    width: 50px;
+    text-align: center;
+    padding: 16px;
+    margin: 5px;
+    border-radius: 3px;
+    font-size: 15px;
+    background-color: rgba(221, 217, 213, 0.677);
+    box-shadow: 0 0 5px 5px rgba(221, 217, 213, 0.677);
+}
+
+button:active {
+    transform: scale(1.1);
+}
+
+#display{
+    height: 50px;
+    width: 400px;
+    max-width: 100%;
+    box-sizing: border-box;
+    font-size: 25px;
+    padding: 15px 50px;
+    margin: 10px;
+    background-color:rgba(221, 217, 213, 0.677);
+}
+
+.row1  ,.row2 ,.row3,.row4{
+    border: 2px solid rgba(167, 144, 127, 0.677);
+    border-radius: 8px;
+    padding: 10px;
+    margin: 20px;
+    background-color: rgba(167, 144, 127, 0.677);
+}
+
+/* RESPONSIVE PART ONLY */
+
+@media (max-width: 768px){
+
+    .calc{
+        width: 90%;
+        padding: 20px;
+    }
+
+    #display{
+        width: 100%;
+        font-size: 22px;
+        padding: 10px 20px;
+    }
+
+    button{
+        width: 45px;
+        height: 45px;
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .row1 ,.row2 ,.row3 ,.row4{
+        margin: 15px 5px;
+        padding: 8px;
+    }
+}
+
+@media (max-width: 480px){
+
+    h1{
+        font-size: 22px;
+    }
+
+    .calc{
+        width: 100%;
+        padding: 15px;
+    }
+
+    #display{
+        font-size: 18px;
+        height: 45px;
+        padding: 10px;
+    }
+
+    button{
+        width: 40px;
+        height: 40px;
+        font-size: 12px;
+        padding: 10px;
+        margin: 3px;
+    }
+
+    .row1 ,.row2 ,.row3 ,.row4{
+        margin: 10px 0;
+        padding: 6px;
+    }
+}
+
+

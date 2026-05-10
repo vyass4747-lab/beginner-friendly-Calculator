@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <h1>calculator! <i class="fa-solid fa-calculator"></i></h1>
+    <div class="calc">
+        <input id="display" type="text" disabled>
+        <div class="row1">
+            <button id="btn" onclick="displaynum('1')">1</button>
+            <button onclick="displaynum('2')">2</button>
+            <button onclick="displaynum('3')">3</button>
+            <button onclick="displaynum('+')">+</button>
+            <button onclick="clearall()">AC</button>
+        </div>
+        <div class="row2">
+            <button onclick="displaynum('4')">4 </button>
+            <button onclick="displaynum('5')">5 </button>
+            <button onclick="displaynum('6')">6 </button>
+            <button onclick="displaynum('-')">- </button>
+            <button onclick="deleteone()"> <i class="fa-solid fa-delete-left"></i></button>
+        </div>
+        <div class="row3">
+            <button onclick="displaynum('7')">7</button>
+            <button onclick="displaynum('8')">8</button>
+            <button onclick="displaynum('9')">9</button>
+            <button onclick="displaynum('*')">x</button>
+            <button onclick="displaynum('.')">.</button>
+        </div>
+        <div class="row4">
+            <button onclick="displaynum('0')">0</button>
+            <button onclick="displaynum('/')">/</button>
+            <button onclick="displaynum('%')">%</button>
+            <button onclick="calculate()">=</button>
+            <button onclick="displaynum('/')">/</button>
+        </div>
+    </div>
+    <script src="calculator.js"></script>
+</body>
+
+</html>
